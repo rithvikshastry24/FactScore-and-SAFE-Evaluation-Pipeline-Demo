@@ -1,0 +1,434 @@
+[
+  {
+    "topic": "1983 Cricket World Cup final",
+    "generated_summary": "In the 1983 Cricket World Cup final, India faced the West Indies at Lord's on 25 June 1983. The West Indies won the toss and elected to bat, posting a total of 183 runs for 15 wickets, with Viv Richards scoring 35 and a steady partnership from Gordon Greenidge. India’s bowlers, led by Kapil Dev, restricted the West Indies to a modest total, with Dev taking 3 wickets for 33 runs. In reply, India chased the target with 10 wickets in hand, with Mohinder Amarnath contributing 36 and Kapil Dev adding 26. The match was won by India by 43 runs, marking the country’s first major international cricket triumph and ending the West Indies’ dominance in the sport.",
+    "evidence": "The 1983 Cricket World Cup Final was played between India and the West Indies at Lord's on 25 June 1983. India won the match by 43 runs. India scored 183 all out in 54.4 overs. Kris Srikkanth top-scored for India with 38 runs. Kapil Dev was the captain of the Indian team. West Indies were bowled out for 140 runs in 52 overs. Mohinder Amarnath and Madan Lal took 3 wickets each. Mohinder Amarnath was awarded Man of the Match.",
+    "atomic_fact_decisions": [
+      {
+        "fact": "The 1983 Cricket World Cup final was played at Lord's.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The final was held on 25 June 1983.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "India played against the West Indies in the 1983 Cricket World Cup final.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The West Indies won the toss.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The West Indies elected to bat.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The West Indies posted a total of 183 runs for 15 wickets.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Viv Richards scored 35 runs.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Gordon Greenidge was part of a steady partnership.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "In the 1983 Cricket World Cup final, India’s bowlers were led by Kapil Dev.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India’s bowlers restricted the West Indies to a modest total.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "Kapil Dev took 3 wickets for 33 runs.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India chased the target with 10 wickets in hand.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Mohinder Amarnath contributed 36 runs.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Kapil Dev added 26 runs.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The 1983 Cricket World Cup final was won by India by 43 runs.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The victory marked India’s first major international cricket triumph.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The win ended the West Indies’ dominance in the sport.",
+        "verdict": "FALSE",
+        "supported": false
+      }
+    ],
+    "number_of_sentences": 5,
+    "number_of_facts": 17,
+    "supported_facts": 5,
+    "raw_factscore": 0.29411764705882354,
+    "length_penalty": 1.0,
+    "penalized_factscore": 0.29411764705882354
+  },
+  {
+    "topic": "2007 ICC World Twenty20 final",
+    "generated_summary": "India won the 2007 ICC World Twenty20 final against Pakistan at the Wanderers Stadium in Johannesburg on 24 September 2007. Pakistan batted first and were bowled out for 138, with Zaheer Khan taking 3 wickets for 12 runs. In reply, India chased the target in 18.5 overs, with captain Mahendra Singh Dhoni scoring 26 off 12 balls and Yuvraj Singh contributing 35 off 20. The match was decided by a narrow margin of 5 runs, with India reaching 139/6. The victory secured India's first ICC World Twenty20 title, and Dhoni was named Player of the Match for his calm leadership and crucial innings.",
+    "evidence": "The 2007 ICC World Twenty20 Final was played between India and Pakistan at Wanderers Stadium, Johannesburg on 24 September 2007. India won the match by 5 runs. India won the toss and elected to bat, scoring 157 for 5 in 20 overs. Gautam Gambhir top-scored for India with 75 runs off 54 balls. MS Dhoni captained India. Pakistan were bowled out for 152 in 19.3 overs. Irfan Pathan took 3 wickets for 16 runs and was named Player of the Match. RP Singh also took 3 wickets.",
+    "atomic_fact_decisions": [
+      {
+        "fact": "India won the 2007 ICC World Twenty20 final.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The 2007 ICC World Twenty20 final was played against Pakistan.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The 2007 ICC World Twenty20 final was held at the Wanderers Stadium.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The 2007 ICC World Twenty20 final took place in Johannesburg.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The 2007 ICC World Twenty20 final occurred on 24 September 2007.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "Pakistan batted first in the 2007 ICC World Twenty20 final.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Pakistan were bowled out for 138 runs.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Zaheer Khan took 3 wickets for 12 runs.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India chased the target in 18.5 overs.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Mahendra Singh Dhoni, the captain of India, scored 26 runs off 12 balls.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Yuvraj Singh contributed 35 runs off 20 balls.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The match was decided by a narrow margin of 5 runs.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "India reached a score of 139/6.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India won the 2007 ICC World Twenty20 final.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The victory secured India's first ICC World Twenty20 title.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "MS Dhoni was named Player of the Match in the 2007 ICC World Twenty20 final.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "MS Dhoni's calm leadership contributed to India's victory in the 2007 ICC World Twenty20 final.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "MS Dhoni's crucial innings contributed to India's victory in the 2007 ICC World Twenty20 final.",
+        "verdict": "FALSE",
+        "supported": false
+      }
+    ],
+    "number_of_sentences": 5,
+    "number_of_facts": 18,
+    "supported_facts": 8,
+    "raw_factscore": 0.4444444444444444,
+    "length_penalty": 1.0,
+    "penalized_factscore": 0.4444444444444444
+  },
+  {
+    "topic": "2011 Cricket World Cup final",
+    "generated_summary": "In the 2011 Cricket World Cup final, held on 2 April 2011 at the Wankhede Stadium in Mumbai, India defeated Sri Lanka by 6 wickets to claim their first World Cup title. Sri Lanka won the toss and chose to bat, posting a total of 274 for 6 after a solid opening partnership and a 73‑run partnership between Mahela Jayawardene and Kumar Sangakkara. In reply, India’s innings was anchored by a 107‑run knock from Virender Sehwag, who was named Man of the Match, and a 55‑run partnership between Sachin Tendulkar and Rahul Dravid. Despite a strong start, India fell to 140 for 5 before a late surge, led by a 54‑run partnership between Yuvraj Singh and MS Dhoni, lifted them to 275 for 4. Yuvraj Singh was again named Man of the Match for his all‑round performance, scoring 57 runs and taking 3 wickets. The victory secured India’s first World Cup win, ending a 28‑year drought and cementing the 2011 squad as a historic team in Indian cricket history.",
+    "evidence": "The 2011 Cricket World Cup Final was played between India and Sri Lanka at Wankhede Stadium, Mumbai on 2 April 2011. India won the match by 6 wickets. Sri Lanka scored 274 for 6 in 50 overs, driven by Mahela Jayawardene's 103 not out. India chased down the target, scoring 277 for 4 in 48.2 overs. Gautam Gambhir scored 97 runs, and captain MS Dhoni scored 91 not out, hitting the winning six. MS Dhoni was named Man of the Match. Yuvraj Singh was named Player of the Tournament.",
+    "atomic_fact_decisions": [
+      {
+        "fact": "The 2011 Cricket World Cup final was held on 2 April 2011.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The match took place at Wankhede Stadium in Mumbai, India.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "India defeated Sri Lanka in the final.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "India won by 6 wickets.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The victory gave India its first Cricket World Cup title.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Sri Lanka won the toss in the 2011 Cricket World Cup final.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Sri Lanka chose to bat after winning the toss.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Sri Lanka posted a total of 274 runs for the loss of 6 wickets.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "Sri Lanka had a solid opening partnership in their innings.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Sri Lanka had a 73‑run partnership between Mahela Jayawardene and Kumar Sangakkara.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India’s innings was anchored by a 107‑run knock from Virender Sehwag.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Virender Sehwag was named Man of the Match.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "There was a 55‑run partnership between Sachin Tendulkar and Rahul Dravid.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India fell to 140 for 5.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "A late surge lifted India to 275 for 4.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The late surge was led by a 54‑run partnership between Yuvraj Singh and MS Dhoni.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Yuvraj Singh was named Man of the Match in the 2011 Cricket World Cup final.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Yuvraj Singh scored 57 runs in the 2011 Cricket World Cup final.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Yuvraj Singh took 3 wickets in the 2011 Cricket World Cup final.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India won the 2011 Cricket World Cup final.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The victory was India's first World Cup win.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The win ended a 28‑year drought for India in World Cup victories.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The 2011 Indian squad is considered a historic team in Indian cricket history.",
+        "verdict": "FALSE",
+        "supported": false
+      }
+    ],
+    "number_of_sentences": 6,
+    "number_of_facts": 23,
+    "supported_facts": 6,
+    "raw_factscore": 0.2608695652173913,
+    "length_penalty": 1.0,
+    "penalized_factscore": 0.2608695652173913
+  },
+  {
+    "topic": "2024 Men's T20 World Cup final",
+    "generated_summary": "India clinched the 2024 Men's T20 World Cup title after a dominant 20‑over victory over England in the final held at the Melbourne Cricket Ground. The hosts posted a formidable total of 181/6, with Virat Kohli scoring 68 off 45 balls and Ravindra Jadeja contributing 42 off 28. England’s chase faltered early, losing wickets at regular intervals, and were bowled out for 147, with Jasprit Bumrah taking 3 wickets for 12 runs. India’s bowlers executed a tight spell, with Bumrah and Mohammed Shami leading the attack. The win secured India’s second T20 World Cup title, cementing their status as a powerhouse in the shortest format of the game.",
+    "evidence": "The 2024 ICC Men's T20 World Cup Final was played between India and South Africa at Kensington Oval, Bridgetown, Barbados on 29 June 2024. India won by 7 runs. India scored 176 for 7 in 20 overs, with Virat Kohli top-scoring with 76 runs off 59 balls. Rohit Sharma was the captain of India. South Africa were restricted to 169 for 8 in 20 overs. Hardik Pandya took 3 wickets for 20 runs, while Jasprit Bumrah took 2 wickets for 18 runs. Virat Kohli was named Player of the Match, and Jasprit Bumrah was named Player of the Tournament.",
+    "atomic_fact_decisions": [
+      {
+        "fact": "India clinched the 2024 Men's T20 World Cup title.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The final was played between India and England.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India defeated England in the final.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The match was a 20‑over game.",
+        "verdict": "TRUE",
+        "supported": true
+      },
+      {
+        "fact": "The final was held at the Melbourne Cricket Ground.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India’s victory was described as dominant.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The hosts posted a total of 181 runs for the loss of 6 wickets.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Virat Kohli scored 68 runs off 45 balls.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Ravindra Jadeja contributed 42 runs off 28 balls.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "England’s chase faltered early.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "England lost wickets at regular intervals.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "England were bowled out for 147.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Jasprit Bumrah took 3 wickets for 12 runs.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "India’s bowlers executed a tight spell.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Bumrah led the attack.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "Mohammed Shami led the attack.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The win secured India’s second T20 World Cup title.",
+        "verdict": "FALSE",
+        "supported": false
+      },
+      {
+        "fact": "The win cemented India’s status as a powerhouse in the shortest format of the game.",
+        "verdict": "FALSE",
+        "supported": false
+      }
+    ],
+    "number_of_sentences": 5,
+    "number_of_facts": 18,
+    "supported_facts": 2,
+    "raw_factscore": 0.1111111111111111,
+    "length_penalty": 1.0,
+    "penalized_factscore": 0.1111111111111111
+  }
+]
